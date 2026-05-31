@@ -1,10 +1,16 @@
 import { portfolioData } from "@/lib/portfolioData";
-import { ShieldCheck, FileSignature, Award, ExternalLink, Lock, Cpu } from "lucide-react";
+import {
+  ShieldCheck,
+  FileSignature,
+  Award,
+  ExternalLink,
+  Lock,
+  Cpu,
+} from "lucide-react";
 
 export const Certificates = () => {
   return (
     <div className="h-full overflow-y-auto overflow-x-hidden p-6 md:p-12 bg-[#0a0a0c] font-inter">
-
       {/* Dynamic Background */}
       <div className="fixed inset-0 pointer-events-none">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-green-500/5 rounded-full blur-[120px]" />
@@ -13,7 +19,6 @@ export const Certificates = () => {
       </div>
 
       <div className="relative max-w-7xl mx-auto z-10">
-
         {/* Header - Security Vault Style */}
         <div className="flex flex-col items-center mb-16 space-y-4">
           <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-green-900/20 border border-green-500/30 text-green-400 text-xs font-mono tracking-widest animate-pulse">
@@ -24,12 +29,12 @@ export const Certificates = () => {
             CREDENTIALS
           </h1>
           <p className="text-slate-400 max-w-xl text-center font-mono text-sm leading-relaxed">
-            // Verified digital certifications and authorized access keys.
+            // Verified digital certifications.
           </p>
         </div>
 
         {/* Certificates Grid - Smart Card Look */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-20">
           {portfolioData.certificates.map((cert, index) => (
             <div
               key={index}
@@ -48,7 +53,6 @@ export const Certificates = () => {
               <div className="h-1 w-full bg-gradient-to-r from-green-500 via-cyan-500 to-green-500 opacity-50" />
 
               <div className="p-6 relative">
-
                 {/* Holographic Chip */}
                 <div className="absolute top-6 right-6 opacity-80">
                   <Cpu className="w-8 h-8 text-green-500/40" />
@@ -59,8 +63,12 @@ export const Certificates = () => {
                     <Award className="w-6 h-6 text-green-400" />
                   </div>
                   <div>
-                    <div className="text-[10px] uppercase tracking-widest text-slate-500 font-mono mb-0.5">Verified Issuer</div>
-                    <div className="text-sm font-semibold text-slate-200">{cert.issuer}</div>
+                    <div className="text-[10px] uppercase tracking-widest text-slate-500 font-mono mb-0.5">
+                      Verified Issuer
+                    </div>
+                    <div className="text-sm font-semibold text-slate-200">
+                      {cert?.issuer}
+                    </div>
                   </div>
                 </div>
 
@@ -70,23 +78,29 @@ export const Certificates = () => {
 
                 {/* ID & Date */}
                 <div className="flex items-center justify-between text-xs font-mono text-slate-500 mt-6 pt-4 border-t border-white/5">
-                  <span>ID: {cert.credentialId.substring(0, 10)}...</span>
-                  <span>{cert.date}</span>
+                  <span>ID: {cert?.credentialId?.substring(0, 10)}...</span>
+                  <span>{cert?.date}</span>
                 </div>
-
+                {/* Category Tag */}
+                <div className="flex items-center justify-between mt-6">
+                  <span className="px-2 py-1 rounded-full text-xs font-bold uppercase bg-green-500/10 border border-green-500/20 text-green-400">
+                    {cert?.category}
+                  </span>
+                </div>
                 {/* Hover Reveal Link */}
-                <a
-                  href={cert.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="absolute inset-0 flex items-center justify-center bg-black/80 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                >
-                  <div className="flex items-center gap-2 px-4 py-2 rounded-full border border-green-500/50 bg-green-500/10 text-green-400 font-bold tracking-wide transform scale-90 group-hover:scale-100 transition-transform">
-                    <ExternalLink className="w-4 h-4" />
-                    VIEW CREDENTIAL
-                  </div>
-                </a>
-
+                {cert.link && (
+                  <a
+                    href={cert.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute inset-0 flex items-center justify-center bg-black/80 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                  >
+                    <div className="flex items-center gap-2 px-4 py-2 rounded-full border border-green-500/50 bg-green-500/10 text-green-400 font-bold tracking-wide transform scale-90 group-hover:scale-100 transition-transform">
+                      <ExternalLink className="w-4 h-4" />
+                      VIEW CREDENTIAL
+                    </div>
+                  </a>
+                )}
               </div>
             </div>
           ))}
@@ -105,24 +119,11 @@ export const Certificates = () => {
           </div>
 
           <div className="lg:col-span-3 grid gap-4">
-            {[
-              {
-                title: "Continuing Education",
-                text: "Completed 40+ hours of professional development courses annually",
-                code: "DEV_OPS_01"
-              },
-              {
-                title: "Industry Certifications",
-                text: "Maintained 6 active technical certifications",
-                code: "SEC_LVL_05"
-              },
-              {
-                title: "Workshops",
-                text: "Attended 12 technical workshops and seminars",
-                code: "WRK_SHOP_12"
-              }
-            ].map((item, idx) => (
-              <div key={idx} className="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-lg bg-white/5 border border-white/5 hover:bg-white/[0.07] transition-colors">
+            {portfolioData?.additionalCertDetails?.map((item, idx) => (
+              <div
+                key={idx}
+                className="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-lg bg-white/5 border border-white/5 hover:bg-white/[0.07] transition-colors"
+              >
                 <div className="flex items-center gap-4">
                   <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
                   <div>
@@ -137,7 +138,6 @@ export const Certificates = () => {
             ))}
           </div>
         </div>
-
       </div>
     </div>
   );

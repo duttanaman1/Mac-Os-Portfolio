@@ -358,7 +358,7 @@ export const Terminal = forwardRef<TerminalHandle, TerminalProps>(({ currentSect
         portfolioData.projects.forEach((project, index) => {
           projectLines.push(
             { type: "output", content: `${index + 1}. ${project.name}` },
-            { type: "output", content: `   ${project.description}` },
+            { type: "output", content: `   ${project.shortDesc}` },
             { type: "output", content: `   Tech: ${project.tech.join(", ")}` },
             { type: "output", content: `   Type 'project ${index + 1}' to open details` },
             { type: "output", content: "" }

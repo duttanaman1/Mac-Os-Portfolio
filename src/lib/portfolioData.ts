@@ -2,173 +2,332 @@
 
 export const portfolioData = {
   about: {
-    name: "NATHISHWAR C",
-    role: "AI Powered Full stack Developer",
-    location: "Krishnagiri, Tamilnadu",
-    bio:
-      `I’m Nathishwar — an AI-Powered Full Stack Developer, open-source builder, and the creator of multiple AI tools and libraries. I build intelligent systems that combine modern full-stack engineering with advanced AI automation.
-
-I’m the author of PywhatKit_alt, Quick Invoice (Python module), and the creator of Ruixen AI — a next-gen AI software ecosystem. I also founded KnowGrow and created Codex, a real-time collaborative coding platform used by developers for instant multi-user sessions.
-
-I’ve worked on 10+ open-source AI projects, contributed to full-stack systems, and explored more than 100+ AI tools and 50+ vibe-code tools. My work spans Gen-AI assistants, automation platforms, real-time apps, and developer tools.
-
-Currently, I’m pursuing B.Tech in Artificial Intelligence & Data Science with strong academic performance, and I specialize in integrating AI models with scalable web apps using Next.js, Node.js, Python, LangChain, and Docker.
-
-When I’m not building, I love listening to music, vibecoding, exploring futuristic tech, and experimenting with creative AI systems that challenge imagination and logic together.`
-    ,
-    education: `B.Tech – Artificial Intelligence & Data Science (2023–2027), CGPA: 9.0`
-    , // kept from your original data
+    name: "Naman Dutta",
+    role: "Senior Software Engineer",
+    location: "Pune, Maharashtra, India",
+    intros: [
+      "Building scalable systems, solving complex problems, and continuously learning define my engineering journey.",
+      "I turn complex business challenges into scalable, secure, and user-centric software solutions.",
+      "Passionate about engineering excellence, innovation, and building products that create measurable impact.",
+      "From distributed systems to AI-powered solutions, I enjoy transforming ideas into production-ready products.",
+      "I thrive at the intersection of software architecture, problem-solving, and emerging technologies.",
+      "Building resilient platforms, driving innovation, and mentoring through action are at the core of what I do.",
+    ],
+    bio: `Hey, I'm Naman Dutta — a backend engineer who gets genuinely excited about distributed systems, clean architecture, and making servers go fast. I'm based out of Pune and currently working at Autodesk, where I spend my days building high-performance platforms that handle tens of thousands of transactions every second.
+    My daily toolkit revolves around Java 21, Spring Boot, Apache Cassandra, Kafka, Redis, and gRPC — basically anything that helps build systems that are reliable, scalable, and don't fall apart under pressure. I've worked across Mastercard and Barclays too, so fintech and enterprise-scale engineering are very much in my DNA.
+    I graduated with a B.Tech in Computer Science from VIT Vellore — a place that gave me a strong foundation, great friendships, and an unhealthy obsession with how computers actually work under the hood.
+    Outside of work, I love sharing what I learn. I write regularly on LinkedIn about System Design, Distributed Systems, Java internals, Kafka, gRPC, security — basically the stuff I find fascinating.
+    Personality-wise, I'm someone who thinks in systems. I like breaking big problems into smaller pieces, understanding trade-offs before making decisions, and never shipping something I wouldn't trust myself. I'm big on ownership — if I take something up, I see it through. I also genuinely enjoy mentoring and learning from the people around me.
+    My philosophy is simple — build things that last, keep learning like a beginner, and always think about the person on the other end of your system. Performance isn't just a metric to me, it's a form of respect for the user.`,
+    education: `B.Tech – Computer Science Engineering (2017-2021), CGPA: 8.61`, // kept from your original data
   },
 
   contact: {
-    email: "nathishwarc@gmail.com",
-    github: "github.com/Nathishwar-prog",
-    linkedin: "linkedin.com/in/nathishwar/",
-    website: "knowgrow.in/",
-    phone: "+91 8838746347",
-    twitter: "@nathishwarc",
-    instagram: "instagram.com/pvt_life_of_nathish",
+    email: "duttanaman1@gmail.com",
+    github: "github.com/duttanaman1/",
+    linkedin: "linkedin.com/in/duttanaman1999/",
+    website: "https://duttanaman1999.netlify.app/",
+    phone: "+91 7339210265",
   },
 
-  education: [
+  coreInterests: [
     {
-      degree: "B.Tech Artificial Intelligence and Data Science",
-      university: "Dhanalakshmi Srinivasan Engineering College",
-      date: "Aug 2023 - May 2027",
-      grade: "9.0 CGPA (Till 4th Sem)",
+      label: "Distributed Systems",
+      desc: "Building resilient and scalable distributed platforms",
+      color: "bg-blue-500",
     },
     {
-      degree: "Bio Mathematics",
-      university: "Marutham matric.Hr.Sec.School",
-      date: "Jun 2021 - May 2023",
-      grade: "89.8%",
+      label: "System Design",
+      desc: "Designing high-scale, fault-tolerant architectures",
+      color: "bg-indigo-500",
+    },
+    {
+      label: "Developer Productivity",
+      desc: "Improving engineering workflows and tooling",
+      color: "bg-emerald-500",
+    },
+    {
+      label: "Microservices",
+      desc: "Building modular and independently deployable services",
+      color: "bg-teal-500",
+    },
+    {
+      label: "Performance Engineering",
+      desc: "Optimizing latency, throughput, and resource efficiency",
+      color: "bg-orange-500",
+    },
+    {
+      label: "Software Architecture",
+      desc: "Creating maintainable and extensible system designs",
+      color: "bg-violet-500",
+    },
+    {
+      label: "Generative AI",
+      desc: "Developing AI-powered applications and agents",
+      color: "bg-cyan-500",
+    },
+    {
+      label: "Technology Research",
+      desc: "Exploring emerging technologies and industry trends",
+      color: "bg-pink-500",
     },
   ],
 
+  education: [
+    {
+      degree: "B.Tech Computer Science Engineering",
+      university: "Vellore Institute of Technology, Vellore",
+      date: "Aug 2017 - July 2021",
+      grade: "8.61 CGPA",
+    },
+    {
+      degree: "Computer Mathematics",
+      university: "Modern Indian School",
+      date: "2015 - 2017",
+      grade: "87%",
+    },
+  ],
+
+  skillsLables: [
+    {
+      label: "Backend Development",
+      desc: "Core & Frameworks",
+      color: "bg-blue-400",
+    },
+    {
+      label: "Frontend Development",
+      desc: "Core & Frameworks",
+      color: "bg-red-400",
+    },
+    {
+      label: "Databases & Caching",
+      desc: "SQL, NoSQL, In-Memory",
+      color: "bg-green-400",
+    },
+    {
+      label: "DevOps & Messaging",
+      desc: "Infrastructure (Third)",
+      color: "bg-orange-400",
+    },
+    {
+      label: "Design & Architecture",
+      desc: "System Design, Patterns",
+      color: "bg-violet-400",
+    },
+    {
+      label: "Tools & Productivity",
+      desc: "Monitoring, AI, IDEs",
+      color: "bg-yellow-400",
+    },
+    {
+      label: "Engineering Practices",
+      desc: "Agile, Leadership",
+      color: "bg-cyan-400",
+    }
+  ],
+  coreSkills: [
+    { skill: "Java", proficiency: "Expert" },
+    { skill: "Springboot", proficiency: "Expert" },
+    { skill: "Hibernate", proficiency: "Advanced" },
+    { skill: "Webflux", proficiency: "Intermediate" },
+    { skill: "Reactjs", proficiency: "Advanced" },
+    { skill: "Typescript", proficiency: "Advanced" },
+    { skill: "Apache cassandra", proficiency: "Advanced" },
+    { skill: "PostgresSQL", proficiency: "Advanced" },
+    { skill: "redis", proficiency: "Beginner" },
+    { skill: "Kafka", proficiency: "Advanced" },
+    { skill: "AWS", proficiency: "Beginner" },
+    { skill: "Claude", proficiency: "Beginner" },
+    { skill: "Microservices", proficiency: "Advanced" }
+  ],
+
   skills: {
-    "Front-End": [
-      "JavaScript (ES6+)",
-      "TypeScript",
-      "React.js",
-      "Next.js",
-      "HTML5",
-      "CSS3",
-      "Tailwind CSS",
-      "Bootstrap",
-      "Responsive UI",
-      "Redux",
-      "Material UI",
-    ],
-    "Back-End": [
-      "Python",
-      "Node.js",
-      "Express.js",
-      "FastAPI",
-      "Flask",
-      "RESTful APIs",
-      "Microservices",
-      "API Design",
-    ],
-    Databases: [
-      "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "Database Architecture",
-      "SQL Joins",
-      "Query Optimization",
-      "Data Modeling",
-    ],
-    "AI & ML": [
-      "TensorFlow",
-      "PyTorch",
-      "Scikit-learn",
-      "OpenCV",
-      "spaCy",
-      "MediaPipe",
-      "Hugging Face Transformers",
-      "LangChain",
-      "OpenAI API",
-    ],
-    "DevOps & Tools": [
-      "Git",
-      "GitHub",
-      "GitLab",
-      "Docker",
-      "Jenkins (CI/CD)",
-      "AWS",
-      "Render",
-      "Netlify",
-      "Vercel",
-      "Linux/WSL",
-      "Shell Scripting",
-      "Postman",
-      "ThunderBolt",
-      "Insomnia",
-    ],
-    "Additional Skills": [
-      "Agile Methodologies",
-      "Agile Scrum",
-      "Documentation",
-      "Software Debugging",
-      "Authentication (JWT, OAuth2)",
-      "WebSockets",
-      "Data Visualization (Matplotlib, Plotly)",
-      "Team Collaboration",
-    ],
+    "Backend Engineering": {
+      "Java": "Advanced",
+      "Spring": "Advanced",
+      "Spring Boot": "Advanced",
+      "Spring MVC": "Advanced",
+      "Spring Data JPA": "Advanced",
+      "Spring Cloud": "Advanced",
+      "Spring Batch": "Advanced",
+      "Hibernate": "Advanced",
+      "JPA": "Advanced",
+      "WebFlux": "Advanced",
+      "Reactive Programming": "Advanced",
+      "REST APIs": "Advanced",
+      "WebSockets": "Advanced",
+      "Maven": "Advanced",
+      "Spring Security": "Advanced",
+      "OpenAPI / Swagger": "Advanced",
+    },
+    "Frontend Engineering": {
+      "React.js": "Advanced",
+      "TypeScript": "Advanced",
+      "JavaScript (ES6+)": "Advanced",
+      "Redux": "Advanced",
+      "HTML5": "Advanced",
+      "CSS3": "Advanced",
+      "Tailwind CSS": "Advanced",
+      "Bootstrap": "Advanced",
+      "jQuery": "Advanced",
+      "Responsive Web Design": "Advanced",
+      "Microfrontends": "Advanced",
+      "Webpack Module Federation": "Advanced",
+      "SWR": "Advanced",
+    },
+    "Databases & Caching": {
+      "Apache Cassandra": "Advanced",
+      "PostgreSQL": "Advanced",
+      "MySQL": "Advanced",
+      "Oracle 19c": "Advanced",
+      "Redis": "Advanced",
+      "Database Design": "Advanced",
+      "Data Modeling": "Advanced",
+      "Query Optimization": "Advanced",
+      "Caching Strategies": "Advanced",
+    },
+    "Messaging & Integration": {
+      "Apache Kafka": "Advanced",
+      "ActiveMQ": "Advanced",
+      "Apache Camel": "Advanced",
+      "gRPC": "Advanced",
+    },
+    "Cloud, Containers & DevOps": {
+      "AWS": "Advanced",
+      "Docker": "Advanced",
+      "Kubernetes": "Advanced",
+      "OpenShift": "Advanced",
+      "Jenkins": "Advanced",
+      "Git": "Advanced",
+      "Tomcat": "Advanced",
+      "SonarQube": "Advanced",
+      "CI/CD": "Advanced",
+    },
+    "Testing & Performance": {
+      "JUnit 5": "Advanced",
+      "Mockito": "Advanced",
+      "TDD": "Advanced",
+      "Unit Testing": "Advanced",
+      "Performance Testing": "Advanced",
+      "Gatling": "Advanced",
+      "BlazeMeter": "Advanced",
+      "JProfiler": "Advanced",
+      "Load Testing": "Advanced",
+      "JVM Performance Tuning": "Advanced",
+    },
+    Security: {
+      "OAuth 2.0": "Advanced",
+      "HashiCorp Vault": "Advanced",
+      "Veracode": "Advanced",
+      "Checkmarx": "Advanced",
+      "BlackDuck": "Advanced",
+    },
+    "AI-Assisted Development": {
+      "Anthropic Claude": "Advanced",
+      "Claude Code": "Advanced",
+      "GitHub Copilot": "Advanced",
+      "Microsoft Copilot": "Advanced",
+    },
+    "Architecture & Design": {
+      "System Design": "Advanced",
+      "Software Architecture": "Advanced",
+      "Microservices": "Advanced",
+      "Distributed Systems": "Advanced",
+      "Event-Driven Architecture": "Advanced",
+      "Design Patterns": "Advanced",
+      "SOLID Principles": "Advanced",
+      "CAP Theorem": "Advanced",
+      "Circuit Breaker": "Advanced",
+      "Scalability": "Advanced",
+      "Fault Tolerance": "Advanced",
+      "High Availability": "Advanced",
+      "CQRS": "Advanced",
+      "SAGA Pattern": "Advanced",
+      "Event Sourcing": "Advanced",
+      "Service Discovery": "Advanced",
+      "API Gateway": "Advanced",
+      "Resilience4j": "Advanced",
+    },
+    Tools: {
+      "Postman": "Advanced",
+      "Splunk": "Advanced",
+      "Dynatrace": "Advanced",
+      "Jira": "Advanced",
+      "Confluence": "Advanced",
+      "Prometheus": "Advanced",
+      "Grafana": "Advanced",
+      "ELK Stack": "Advanced",
+      "Distributed Tracing": "Advanced",
+    },
+    "Engineering Practices & Leadership": {
+      "Agile Methodologies": "Advanced",
+      "Scrum": "Advanced",
+      "Technical Leadership": "Advanced",
+      "Mentoring": "Advanced",
+      "Documentation": "Advanced",
+      "Stakeholder Management": "Advanced",
+      "Cross-Functional Collaboration": "Advanced",
+      "Product Thinking": "Advanced",
+    },
   },
 
   workExperience: [
     {
-      role: "AI Full Stack Developer Intern",
-      company: "Tech Innovations Inc.",
-      date: "Jan 2022 – Mar 2024",
-      description: "Led enterprise web & AI features across front-end, back-end, and cloud.",
-      achievements: [
-        "Architected microservices for 100k+ users.",
-        "Built internal RAG documentation search.",
-        "Cut deploy time 60% with CI/CD.",
-      ],
+      role: "Senior Software Engineer",
+      company: "Autodesk",
+      date: "Jun 2026 – Present",
+      description:
+        "Building high-scale distributed platforms focused on consistency, security, performance, and reliability.",
+      achievements: [],
       color: "cyan",
-      status: "completed",
-      t: 0.1,
+      status: "current",
+      t: 0.075,
       rightSide: false,
     },
     {
-      role: "Frontend Developer Intern",
-      company: "Digital Solutions LLC",
-      date: "Mar 2020 – Dec 2021",
-      description: "React/Vue developer; partnered with Design for pixel-perfect UI.",
+      role: "Software Development Engineer 2",
+      company: "Mastercard",
+      date: "May 2024 – Jun 2026",
+      description:
+        "Designed scalable backend systems, event-driven architectures, and enterprise-grade data platforms.",
       achievements: [
-        "Shipped 15+ production apps.",
-        "Created a shared design system used by 8 teams.",
+        "Built high-consistency Cassandra platform supporting 50K TPS.",
+        "Reduced processing time by 58% from 12 minutes to 5 minutes.",
+        "Benchmarked Java 21 Virtual Threads for scalability.",
+        "Migrated legacy UI to React microfrontend architecture.",
       ],
       color: "blue",
       status: "completed",
-      t: 0.3,
+      t: 0.25,
       rightSide: true,
     },
     {
-      role: "Python Developer Intern",
-      company: "Ascender",
-      date: "Apr 2024 – Jun 2024",
-      description: "APIs, automation & data tooling with Python; delivery speed focus.",
+      role: "Software Developer",
+      company: "Barclays",
+      date: "Aug 2021 – Apr 2024",
+      description:
+        "Developed microservices, event-driven workflows, and customer acquisition platforms.",
       achievements: [
-        "Reduced build times by 35% with parallel jobs.",
-        "Shipped internal CLI used by 10+ engineers.",
+        "Contributed to 55% growth in retail client acquisition.",
+        "Reduced CPU utilization by 60% through Apache Camel modernization.",
+        "Resolved 500+ Veracode security vulnerabilities.",
+        "Automated deployments reducing deployment time by 40%.",
       ],
       color: "emerald",
       status: "completed",
-      t: 0.5,
+      t: 0.32,
       rightSide: false,
     },
     {
-      role: "AI/ML Engineer — Internship",
-      company: "Google",
-      date: "May 2023 – Aug 2023",
-      description: "Prototyped models & eval pipelines; collaborated with research.",
+      role: "Full Stack Developer Intern",
+      company: "Techniqa Solutions",
+      date: "Apr 2020 – Jun 2020",
+      description:
+        "Built full-stack web applications and integrated third-party services and APIs.",
       achievements: [
-        "Improved inference by 18% via quantization.",
-        "Built dataset-drift visualization tool.",
+        "Integrated 6+ end-to-end production websites.",
+        "Implemented Google, Facebook, GPay, and Paytm integrations.",
+        "Worked with FaceAPI and Web Audio Analyzer technologies.",
       ],
       color: "amber",
       status: "completed",
@@ -176,17 +335,19 @@ When I’m not building, I love listening to music, vibecoding, exploring futuri
       rightSide: true,
     },
     {
-      role: "ML Engineer — Internship",
-      company: "Unified Mentor",
-      date: "Sep 2023 – Dec 2023",
-      description: "Training pipelines & MLOps; added accuracy/quality monitoring.",
+      role: "PHP Web Developer Intern",
+      company: "10Orbits",
+      date: "Jun 2019 – Jul 2019",
+      description:
+        "Developed reusable web components and recommendation systems using PHP and MySQL.",
       achievements: [
-        "Feature extraction automation; F1 = 0.92.",
-        "Data validation checks integrated in CI.",
+        "Built job recommendation engine using regression algorithms.",
+        "Developed reusable templates and MVC-based applications.",
+        "Contributed to multiple client-facing web projects.",
       ],
       color: "rose",
       status: "completed",
-      t: 0.9,
+      t: 0.75,
       rightSide: false,
     },
   ],
@@ -194,478 +355,1258 @@ When I’m not building, I love listening to music, vibecoding, exploring futuri
   // ✅ Your existing portfolio projects fully merged + preserved
   projects: [
     {
-      title: "Gen AI-Tutor (Ruixen AI)",
-      subtitle: "AI-powered tutoring platform",
-      name: "Gen AI-Tutor (Ruixen AI)",
-      description: "AI-powered tutoring platform for general knowledge and subject-specific topics",
-      tech: ["React", "Node.js", "PostgreSQL", "Stripe", "OpenAI API", "Next.js"],
-      live: "https://aitutor.knowgrow.in",
-      codeLink: "https://github.com/Nathishwar-prog/ai-tutor-main",
-      demoPhotos: [
-        "/genAiProject/preview1.png",
-        "/genAiProject/preview2.png",
-        "/genAiProject/preview3.png",
-        "/genAiProject/preview4.png",
-        "/genAiProject/preview5.png",
-        "/genAiProject/preview6.png",
-        "/genAiProject/preview7.png",
-        "/genAiProject/preview8.png",
-        "/genAiProject/preview9.png",
-        "/genAiProject/preview10.png",
-        "/genAiProject/preview11.png",
-        "/genAiProject/preview12.png",
-        "/genAiProject/preview13.png",
-        "/genAiProject/preview14.png",
-        "/genAiProject/preview15.png",
-        "/genAiProject/preview16.png",
-        "/genAiProject/preview17.png",
-        "/genAiProject/preview18.png",
-        "/genAiProject/preview19.png",
-        "/genAiProject/preview20.png",
-        "/genAiProject/preview21.png",
-        "/genAiProject/preview22.png",
-        "/genAiProject/preview23.png",
-        "/genAiProject/preview24.png",
+      title: "Sensitive Data Platform",
+      subtitle:
+        "Unified Tokenization & Encryption Platform for Sensitive Data Across Enterprise",
+      name: "Sensitive Data Platform",
+      shortDesc: "Centralized near-real-time platform that protects and tokenizes sensitive and PII data using SGX enclave-based cryptography.",
+      description:
+        "Centralized near-real-time platform that protects and tokenizes sensitive and PII data using SGX enclave-based cryptography, offloading encryption overhead from client services, eliminating duplication of protection efforts, reducing plaintext proliferation, automating encryption key rotation across billions of records, and enabling secure low-latency cross-service communication through centralized tokenization aligned with PCI-v4 practices.",
+      tech: [
+        "Java",
+        "Java 21",
+        "Spring Boot",
+        "Spring",
+        "Apache Cassandra",
+        "Kafka",
+        "Redis",
+        "Caffeine",
+        "Dynatrace",
+        "Splunk",
+        "Claude",
+        "GitHub Copilot",
+        "Checkmarx",
+        "Blackduck",
+        "PCF",
+        "Jenkins",
+        "AWS",
       ],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
       innovation: [
-        "Multi-model AI orchestration delivering adaptive learning",
-        "Real-time personalized feedback",
-        "Dynamic content generation for every learner.",
+        "Linearizable consistency using Cassandra LWT at 50K TPS",
+        "Zero-downtime double-buffered encryption key rotation",
+        "Worker-sweeper architecture with idempotent processing",
+        "High-reliability distributed platform with partial failure recovery",
       ],
       keyFeatures: [
-        "Adaptive AI tutoring engine",
-        "Sperate AI model for based on use cases",
-        "Natural language understanding for precise query handling",
-        "Personalized recommendations based on user behavior",
-        "Real-time feedback analysis",
-        "Scalable microservice backend",
-        "Secure JWT authentication",
+        "PII tokenization and secure data vaulting",
+        "Async ingestion with retry and recovery mechanisms",
+        "Idempotent distributed processing",
+        "Real-time monitoring and observability",
+        "Rate limiting and resilience controls",
+        "Custom health indicators and alerting",
+        "Scalable event-driven architecture",
+        "50K TPS with sub-10ms latency at scale",
       ],
-      code: {
-        language: "typescript",
-        content: `// AI Service Integration Example usage 
-const aiService = new AiService({
-  model: 'gpt-4',
-  temperature: 0.7
-});
-
-async function getTutorResponse(topic: string, userQuery: string) {
-  const context = await retrieveContext(topic);
-  const response = await aiService.generate({
-    prompt: \`Act as a tutor for \${topic}. User asks: \${userQuery}\`,
-    context
-  });
-  return response;
-}`,
-      },
+      code: null,
       preview: null,
     },
 
     {
-      title: "AI-Driven Adaptive Revision Tool",
-      subtitle: "AI-powered revision tool",
-      name: "AI-Driven Adaptive Revision Tool",
-      description: "AI-powered revision tool for general knowledge and subject-specific topics",
-      tech: ["React", "Next.js", "Tailwind CSS", "OpenAI API","Three.js","PostgreSQL","Node.js"],
-      live: "https://revision.knowgrow.in",
-      codeLink: "https://github.com/Nathishwar-prog/revison-tool",
-      demoPhotos: [
-        "/revisionProject/LoginPage.png",
-        "/revisionProject/AddFrom.png",
-        "/revisionProject/DashBoard.png",
-        "/revisionProject/AnalyticsPhoto.png",
-        "/revisionProject/KnowledgeLibrary.png",
-        "/revisionProject/KnowledgeVisual.png",
-        "/revisionProject/RevisionCompletion.png",
-        "/revisionProject/RevisionMode.png",
-        "/revisionProject/VivaVoiceStarter.png",
-        "/revisionProject/VivaVoiceEngine1.png",
-        "/revisionProject/VivaVoiceEngine2.png",
-        "/revisionProject/VivaVoiceEngine3.png",
-        "/revisionProject/VivaVoiceEngine4.png",
+      title: "Enterprise Loyalty Offers Platform",
+      subtitle: "Event-Driven Customer Engagement Platform",
+      name: "Enterprise Loyalty Offers Platform",
+      shortDesc: "Distributed platform delivering personalized customer offers.",
+
+      description:
+        "Distributed platform delivering personalized customer offers through event-driven workflows, Kafka-based SAGA orchestration, Redis caching, and microfrontend architecture, enabling scalable offer management, low-latency APIs, and seamless user experiences across enterprise loyalty ecosystems.",
+      tech: [
+        "Java 17",
+        "Spring Boot",
+        "Kafka",
+        "Redis",
+        "PostgreSQL",
+        "React",
+        "JQuery",
+        "Microfrontend",
+        "SAGA",
+        "Dynatrace",
+        "Splunk",
+        "Claude",
+        "Checkmarx",
+        "PCF",
+        "Jenkins",
       ],
-  
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
       innovation: [
-        "AI-powered adaptive learning engine",
-        "Multi-modal AI orchestration for personalized learning",
-        "Immersive learning with 3D visualization and AI"
+        "Kafka-based SAGA choreography for distributed transactions",
+        "Microfrontend architecture using Module Federation",
+        "Redis-powered low-latency offer delivery",
+        "Real-time offer generation and orchestration",
       ],
-      keyFeatures: ["AI-powered adaptive learning", "3D visualization", "Personalized learning", "Real-time feedback", "Status tracking", "Priority tagging"],
-      code: {
-        language: "typescript",
-        content: `// revision-engine.ts
-
-/**
- * AI-Driven Revision Intelligence System
- * -------------------------------------
- * Features:
- * - Enhanced SM-2 Algorithm
- * - Forgetting Score Adjustment
- * - Confidence Trend Analysis
- * - Priority Calculation
- */
-
-type Confidence = 1 | 2 | 3 | 4 | 5;
-
-interface RevisionRecord {
-  conceptId: string;
-
-  // Core spaced repetition fields
-  interval: number;            // days
-  easeFactor: number;          // learning speed factor
-  repetition: number;          // successful repetitions
-
-  // Tracking
-  lastReviewedAt: Date | null;
-  nextReviewAt: Date | null;
-
-  // Intelligence layer
-  confidenceHistory: Confidence[];
-  totalReviews: number;
-  failedReviews: number;
-  forgetScore: number;
-}
-
-/**
- * MAIN FUNCTION → Update revision after user review
- */
-export function updateRevision(
-  record: RevisionRecord,
-  confidence: Confidence
-): RevisionRecord {
-  const today = new Date();
-
-  // -----------------------------
-  // 1. Update review statistics
-  // -----------------------------
-  record.totalReviews += 1;
-
-  if (confidence < 3) {
-    record.failedReviews += 1;
-  }
-
-  // Forgetting score = failure ratio
-  record.forgetScore =
-    record.failedReviews / record.totalReviews;
-
-  // Store last 5 confidence values
-  record.confidenceHistory.push(confidence);
-  if (record.confidenceHistory.length > 5) {
-    record.confidenceHistory.shift();
-  }
-
-  // -----------------------------
-  // 2. Update Ease Factor (SM-2)
-  // -----------------------------
-  let EF = record.easeFactor;
-
-  EF =
-    EF +
-    (0.1 -
-      (5 - confidence) *
-        (0.08 + (5 - confidence) * 0.02));
-
-  if (EF < 1.3) EF = 1.3;
-
-  record.easeFactor = EF;
-
-  // -----------------------------
-  // 3. Update Interval
-  // -----------------------------
-  if (confidence < 3) {
-    // User forgot → reset learning
-    record.repetition = 0;
-    record.interval = 1;
-  } else {
-    record.repetition += 1;
-
-    if (record.repetition === 1) {
-      record.interval = 1;
-    } else if (record.repetition === 2) {
-      record.interval = 3;
-    } else {
-      record.interval = Math.round(
-        record.interval * record.easeFactor
-      );
-    }
-  }
-
-  // -----------------------------
-  // 4. Intelligence Adjustment
-  // -----------------------------
-
-  // A. Adjust based on forget score
-  if (record.forgetScore > 0.4) {
-    // User often forgets → reduce interval
-    record.interval = Math.max(
-      1,
-      Math.round(record.interval * 0.7)
-    );
-  }
-
-  // B. Confidence trend detection
-  if (isDecreasingTrend(record.confidenceHistory)) {
-    // Concept becoming weak → reduce interval
-    record.interval = Math.max(
-      1,
-      Math.round(record.interval * 0.8)
-    );
-  }
-
-  // -----------------------------
-  // 5. Set Dates
-  // -----------------------------
-  record.lastReviewedAt = today;
-
-  const next = new Date(today);
-  next.setDate(today.getDate() + record.interval);
-
-  record.nextReviewAt = next;
-
-  return record;
-}
-
-/**
- * Calculate priority for today's revision list
- */
-export function calculatePriority(record: RevisionRecord): number {
-  const confidence =
-    record.confidenceHistory[
-      record.confidenceHistory.length - 1
-    ] || 3;
-
-  let priority =
-    (1 / record.interval) * 0.4 + // shorter interval → higher priority
-    (1 - confidence / 5) * 0.3 +  // lower confidence → higher priority
-    record.forgetScore * 0.3;     // more forgetting → higher priority
-
-  // Delay penalty (missed revision)
-  if (record.nextReviewAt) {
-    const today = new Date();
-    const delayDays =
-      (today.getTime() - record.nextReviewAt.getTime()) /
-      (1000 * 60 * 60 * 24);
-
-    if (delayDays > 0) {
-      priority += Math.min(0.2, delayDays * 0.05);
-    }
-  }
-
-  return Number(priority.toFixed(3));
-}
-
-/**
- * Detect decreasing confidence trend
- * Example: [5,4,3,2] → true
- */
-function isDecreasingTrend(history: Confidence[]): boolean {
-  if (history.length < 3) return false;
-
-  let decreasing = true;
-
-  for (let i = 1; i < history.length; i++) {
-    if (history[i] >= history[i - 1]) {
-      decreasing = false;
-      break;
-    }
-  }
-
-  return decreasing;
-}
-
-/**
- * Get today's revision plan
- */
-export function getTodayRevisionPlan(
-  records: RevisionRecord[]
-): RevisionRecord[] {
-  const today = new Date();
-
-  return records
-    .filter(
-      (r) =>
-        r.nextReviewAt &&
-        r.nextReviewAt <= today
-    )
-    .map((r) => ({
-      ...r,
-      priority: calculatePriority(r),
-    }))
-    .sort((a: any, b: any) => b.priority - a.priority)
-    .slice(0, 20);
-}`,
-      },
+      keyFeatures: [
+        "Persona-based offer generation",
+        "Bulk offer creation and CSV exports",
+        "Distributed workflow orchestration",
+        "Redis caching layer",
+        "Optimistic UI updates using SWR",
+        "Microfrontend architecture",
+        "Sub-100ms API response times",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Version Migration & CI/CD Modernization",
+      subtitle:
+        "Enterprise-Wide Application Modernization, Containerization, and Deployment Automation Initiative",
+      name: "Version Migration & CI/CD Modernization",
+      shortDesc: "Large-scale modernization initiative focused on upgrading legacy services.",
+      description:
+        "Large-scale modernization initiative focused on upgrading legacy services, standardizing deployment pipelines, strengthening security governance, and accelerating software delivery. The project introduced automated quality gates, containerized workloads, CQRS-based service patterns, and OpenShift deployment strategies, enabling reliable zero-downtime releases across more than fifty enterprise applications.",
+      tech: [
+        "Jenkins",
+        "Apache Camel",
+        "Docker",
+        "OpenShift",
+        "Spring",
+        "Spring Cloud",
+        "Docker",
+        "ActiveMQ",
+        "SonarQube",
+        "Veracode",
+        "CQRS",
+      ],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Migration and modernization of 50+ enterprise services",
+        "CQRS implementation for scalable read-write separation",
+        "Automated quality and security gate enforcement",
+        "Zero-downtime OpenShift deployment architecture",
+      ],
+      keyFeatures: [
+        "Multi-stage Jenkins CI/CD pipelines",
+        "Automated code quality validation",
+        "Security vulnerability scanning",
+        "Docker-based containerization",
+        "Rolling deployment strategies",
+        "Production deployment automation",
+        "Dependency and framework upgrades",
+        "SOLID-driven application refactoring",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Partner Launch Onboarding",
+      subtitle:
+        "Configuration-Driven Partner Product Onboarding and Workflow Automation Platform",
+      name: "Partner Launch Onboarding",
+      shortDesc: "Flexible onboarding platform enabling rapid launch of new financial products and partner integrations.",
+      description:
+        "Flexible onboarding platform enabling rapid launch of new financial products and partner integrations through configuration-driven workflows. The solution eliminated redeployment requirements for onboarding changes, automated partner setup processes, and supported multiple card and loyalty product journeys through dynamic forms, external integrations, and reusable onboarding configurations.",
+      tech: [
+        "React",
+        "Spring Boot",
+        "Microservices",
+        "ReactJs",
+        "Redux",
+        "REST APIs",
+        "JSON/YAML Configuration",
+        "Kibana",
+        "Veracode",
+        "Jenkins",
+        "Guava Cache",
+      ],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Configuration-driven onboarding engine architecture",
+        "Dynamic product onboarding without application redeployment",
+        "Reusable onboarding workflows across multiple business lines",
+        "Automated KYC data prefill integration",
+      ],
+      keyFeatures: [
+        "Multi-product onboarding support",
+        "JSON/YAML-based workflow configuration",
+        "Dynamic React onboarding forms",
+        "REST API integrations",
+        "KYC prefill automation",
+        "Partner-specific onboarding journeys",
+        "Redux-based state management",
+        "Scalable onboarding workflow management",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Frictionless Apply",
+      subtitle: "Large-Scale Credit Card Processing Platform",
+      name: "Frictionless Apply",
+      shortDesc: "Microservices-based credit application platform designed to streamline customer onboarding.",
+      description:
+        "Microservices-based credit application platform designed to streamline customer onboarding through Apache Camel orchestration, high-throughput processing, and Strangler Fig migration patterns, reducing application processing time while improving scalability, reliability, and operational efficiency.",
+      tech: [
+        "Java",
+        "Spring Boot",
+        "Apache Camel",
+        "Microservices",
+        "REST APIs",
+        "ReactJS",
+      ],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Strangler Fig migration with zero downtime",
+        "Processing capacity of 500M applications per day",
+        "Enterprise Integration Pattern implementation",
+        "Reactive performance optimization",
+      ],
+      keyFeatures: [
+        "Credit application orchestration",
+        "Facade-based traffic routing",
+        "Content-based routing",
+        "Aggregator and splitter workflows",
+        "Microservice migration strategy",
+        "Performance-optimized processing",
+        "High availability architecture",
+      ],
+      code: null,
       preview: null,
     },
 
     {
-      title: "Weather Dashboard",
-      subtitle: "Data visualization for forecasts",
-      name: "Weather Dashboard",
-      description: "Beautiful weather forecast application with interactive data visualization charts.",
-      tech: ["React", "OpenWeather API", "Chart.js"],
-      live: "https://nathishwar.me",
-      codeLink: "https://github.com/Nathishwar-prog", // Updated to generic github as specific link was placeholder
+      title: "Guildfest 2025: Volunteer Coordination",
+      subtitle:
+        "Cross-Functional Volunteer Engagement and Internal Event Coordination Initiative",
+      name: "Guildfest 2025: Volunteer Coordination",
+      shortDesc: "Volunteer coordination initiative supporting a large-scale internal organizational event.",
+      description:
+        "Volunteer coordination initiative supporting a large-scale internal organizational event through structured communication, stakeholder alignment, and engagement planning. The effort streamlined volunteer onboarding, promoted effective collaboration across multiple guild workstreams, and established a scalable communication framework for event execution and participation management.",
+      tech: [],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
       innovation: [
-        "Location-based automatic forecasting",
-        "Interactive charts for temperature trends",
-        "Responsive design for all devices",
+        "Structured volunteer engagement strategy",
+        "Cross-guild communication framework",
+        "Scalable stakeholder coordination model",
+        "Three-pillar volunteer self-selection approach",
       ],
-      keyFeatures: ["Weather forecasting", "Data visualization", "User-friendly interface", "City search", "5-day forecast"],
-      code: {
-        language: "typescript",
-        content: `// Fetch weather data from OpenWeather API
-
-interface WeatherData {
-  temp: number;
-  description: string;
-  humidity: number;
-  windSpeed: number;
-}
-
-export async function fetchWeather(city: string): Promise<WeatherData> {
-  const apiKey = process.env.OPENWEATHER_API_KEY;
-  const url = \`https://api.openweathermap.org/data/2.5/weather?q=\${city}&appid=\${apiKey}&units=metric\`;
-
-  const response = await fetch(url);
-  const data = await response.json();
-
-  return {
-    temp: Math.round(data.main.temp),
-    description: data.weather[0].description,
-    humidity: data.main.humidity,
-    windSpeed: data.wind.speed,
-  };
-}`,
-      },
+      keyFeatures: [
+        "Volunteer coordination",
+        "Stakeholder communication",
+        "Workstream collaboration",
+        "Event planning support",
+        "Engagement management",
+        "Volunteer onboarding strategy",
+        "Expectation management",
+        "Internal event promotion",
+      ],
+      code: null,
       preview: null,
     },
     {
-      title: "Codex - Collaborative Editor",
-      subtitle: "Real-time multi-user coding platform",
-      name: "Codex",
-      description: "A real-time collaborative coding platform used by developers for instant multi-user sessions, featuring shared cursor tracking and syntax highlighting.",
-      tech: ["Next.js", "WebSockets", "Monaco Editor", "Tailwind CSS"],
-      live: "https://codex.knowgrow.in",
-      codeLink: "https://github.com/Nathishwar-prog/CodexApp",
+      title: "AI & Data Learning Circle for Transaction Analysis",
+      subtitle:
+        "AI-Driven Financial Transaction Analytics and Machine Learning Exploration Program",
+      name: "AI & Data Learning Circle for Transaction Analysis",
+      shortDesc: "AI and machine learning exploration program focused on financial transaction analysis.",
+      description:
+        "Collaborative learning initiative focused on applying artificial intelligence and machine learning techniques to financial transaction analysis. The program explored anomaly detection, predictive analytics, feature engineering, and model evaluation approaches for building AI-ready transaction processing systems and fraud detection capabilities.",
+      tech: ["Machine Learning", "AI", "Data Analytics"],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
       innovation: [
-        "Low-latency operational transformation for conflict-free editing",
-        "Real-time visibility of peer cursors and selections",
-        "Automated session management and workspace persistence",
+        "AI-based transaction analysis exploration",
+        "Machine learning driven anomaly detection strategies",
+        "AI-ready feature engineering approaches",
+        "Evaluation of supervised and unsupervised learning models",
       ],
-      keyFeatures: ["Multi-user collaboration", "Shared cursors", "Syntax highlighting", "Live chat", "Session persistence"],
-      code: {
-        language: "typescript",
-        content: `// WebSocket synchronization for cursor tracking
-socket.on('cursor-move', ({ userId, position }) => {
-  updateUserCursor(userId, position);
-});
+      keyFeatures: [
+        "Transaction trend analysis",
+        "Anomaly detection research",
+        "Feature engineering",
+        "Machine learning experimentation",
+        "Model evaluation",
+        "Financial data analytics",
+        "Supervised learning approaches",
+        "Unsupervised learning approaches",
+      ],
+      code: null,
+      preview: null,
+    },
 
-export function updateUserCursor(userId: string, position: { line: number, ch: number }) {
-  const cursorElement = document.getElementById(\`cursor-\${userId}\`);
-  if (cursorElement) {
-    cursorElement.style.top = \`\${position.line * 20}px\`;
-    cursorElement.style.left = \`\${position.ch * 8}px\`;
-  }
-}
-  
-// User types code or query in the editor
-onUserInput(input) {
-    // Debounce input to avoid excessive requests
-    if (inputIsCode(input)) {
-        // Send code to AI backend for suggestion
-        suggestions = getSuggestionsFromAI(input);
-        displaySuggestions(suggestions);
-    } else if (inputIsSearchQuery(input)) {
-        // Perform smart search
-        results = searchCodebaseOrDocs(input);
-        displaySearchResults(results);
-    }
-    // Apply real-time utilities (lint, format, highlight)
-    utilities = applyDeveloperUtilities(input);
-    displayUtilitiesFeedback(utilities);
-}`
-      },
-      demoPhotos:[
-        "/codexProject/preview1.png",
-        "/codexProject/preview2.png",
-        "/codexProject/preview3.png",
-        "/codexProject/preview4.png",
-        "/codexProject/preview5.png",
-        "/codexProject/preview6.png",
-        "/codexProject/preview7.png",
-        "/codexProject/preview8.png",
-        "/codexProject/preview9.png",
-        "/codexProject/preview10.png",
-        "/codexProject/preview11.png",
-        "/codexProject/preview12.png",
-        "/codexProject/preview13.png",
-        "/codexProject/preview14.png",
-        "/codexProject/preview15.png",
-        "/codexProject/preview16.png",
-        "/codexProject/preview17.png",
+    {
+      title: "Start-Up Web Application",
+      subtitle:
+        "Business Operations, Inventory, CRM, and Financial Management Platform",
+      name: "Start-Up Web Application",
+      shortDesc: "Business management platform for inventory, CRM, accounting, and operational analytics.",
+      description:
+        "Business management platform created to help startups manage inventory, customer relationships, accounting processes, and operational analytics from a unified interface. The application supported configurable business models, customizable product structures, and reporting capabilities to improve operational visibility and decision-making.",
+      tech: [],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Unified startup operations management platform",
+        "Flexible multi-business-model schema design",
+        "Configurable product and cost structures",
+        "Integrated business analytics framework",
       ],
+      keyFeatures: [
+        "Inventory management",
+        "CRM capabilities",
+        "Accounting workflows",
+        "Business analytics dashboards",
+        "Revenue tracking",
+        "Product management",
+        "Cost management",
+        "Operational reporting",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Billing Management System",
+      subtitle:
+        "Role-Based Billing, Invoicing, and Business Operations Management Platform",
+      name: "Billing Management System",
+      shortDesc: "Web-based billing and administration platform for invoicing, user management, and financial operations.",
+      description:
+        "Web-based billing and administration platform designed to streamline invoicing, user management, and financial operations. The application provided role-based access controls, dynamic invoice generation, tax calculations, and a normalized relational data model to support secure and efficient business processes.",
+      tech: ["PHP", "MySQL", "HTML", "CSS", "jQuery"],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Multi-role administrative architecture",
+        "Configurable VAT and GST calculation engine",
+        "Normalized relational database design",
+        "Role-based access control implementation",
+      ],
+      keyFeatures: [
+        "Invoice generation",
+        "User management",
+        "RBAC authentication",
+        "Session management",
+        "Tax calculations",
+        "Financial record management",
+        "Relational data modeling",
+        "Administrative dashboards",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Online Examination Management System",
+      subtitle:
+        "Secure Online Examination and Remote Proctoring Management Platform",
+      name: "Online Examination Management System",
+      shortDesc: "Online examination and remote proctoring platform with face detection, browser monitoring, and multi-signal fraud detection.",
+      description:
+        "Comprehensive examination platform enabling online assessments, enrollment management, and remote proctoring. The system incorporated face detection, browser activity monitoring, audio validation, and payment integration to enhance exam integrity while supporting multiple user roles and large-scale examination workflows.",
+      tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "jQuery"],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Self-invigilation and remote proctoring framework",
+        "FaceAPI.js-based examination monitoring",
+        "Multi-signal fraud detection approach",
+        "Idempotent payment transaction handling",
+      ],
+      keyFeatures: [
+        "Online examinations",
+        "Remote proctoring",
+        "Face detection monitoring",
+        "Audio activity validation",
+        "Browser tab tracking",
+        "Role-based access management",
+        "Enrollment management",
+        "Payment gateway integration",
+      ],
+      code: null,
+      preview: null,
+    },
+
+    {
+      title: "Diagnosis of Parkinson's Disease via Speech Analysis",
+      subtitle: "Machine Learning Research Project",
+      name: "Diagnosis of Parkinson's Disease via Speech Analysis",
+      shortDesc: "Machine learning solution for early Parkinson's disease detection using speech and voice analysis.",
+      description:
+        "Machine learning solution that predicts Parkinson's disease using biomedical speech features and voice analysis techniques, leveraging classification algorithms to enable non-invasive early diagnosis and improve the accuracy of healthcare decision-making.",
+      tech: [
+        "Python",
+        "Machine Learning",
+        "KNN",
+        "Decision Trees",
+        "Naive Bayes",
+      ],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Speech-based disease prediction",
+        "Comparative ML model evaluation",
+        "Biomedical feature engineering",
+        "Clinical dataset analysis",
+      ],
+      keyFeatures: [
+        "Voice signal analysis",
+        "22 biomedical speech features",
+        "Cross-validation testing",
+        "Confusion matrix evaluation",
+        "KNN accuracy of 86.44%",
+        "Automated prediction workflow",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "HOME AUTOMATION: SMART FANS",
+      subtitle: "Computer Vision-Based IoT Automation",
+      name: "HOME AUTOMATION: SMART FANS",
+      shortDesc: "Computer vision-powered home automation system for touchless fan control through hand gesture recognition.",
+      description:
+        "Computer vision-powered home automation system that enables touchless fan control through hand gesture recognition, image processing, and feature extraction techniques, providing an accessible and intelligent approach to everyday IoT automation.",
+      tech: ["Python", "OpenCV", "Computer Vision", "PCA", "Image Processing"],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Touchless fan control using gestures",
+        "Otsu thresholding for gesture detection",
+        "PCA-based feature dimensionality reduction",
+        "Accessibility-focused automation design",
+      ],
+      keyFeatures: [
+        "Hand gesture recognition",
+        "Finger-count based controls",
+        "Real-time image processing",
+        "Gesture matching engine",
+        "Low-cost automation solution",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Login System Using Hand Gesture Recognition",
+      subtitle:
+        "Computer Vision Based Gesture Authentication and Access Control System",
+      name: "Login System Using Hand Gesture Recognition",
+      shortDesc: "Computer vision-based authentication system that replaces traditional passwords with hand gesture recognition and passcode authentication.",
+      description:
+        "Computer vision authentication system that replaces traditional passwords with gesture-based login workflows. The solution leveraged image processing techniques, contour analysis, and finger-count recognition to create a secure gesture passcode mechanism capable of identifying predefined authentication patterns.",
+      tech: ["Python", "OpenCV"],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Gesture-based authentication mechanism",
+        "Finger-count driven passcode system",
+        "Contour and cosine-rule recognition approach",
+        "Computer vision powered login workflow",
+      ],
+      keyFeatures: [
+        "Hand gesture recognition",
+        "Authentication system",
+        "Skin segmentation",
+        "Otsu binarization",
+        "Contour mapping",
+        "Finger counting",
+        "Passcode validation",
+        "OpenCV image processing",
+      ],
+      code: null,
+      preview: null,
+    },
+    {
+      title: "Improvising Round Robin Algorithm through Dynamic Time Quantum",
+      subtitle:
+        "Adaptive CPU Scheduling Algorithm Using Dynamic Time Quantum Optimization",
+      name: "Improvising Round Robin Algorithm through Dynamic Time Quantum",
+      shortDesc: "Operating systems research project proposing an enhanced Round Robin scheduling algorithm that dynamically adjusts time quantum based on average remaining burst time.",
+      description:
+        "Operating systems research project proposing an enhanced Round Robin scheduling algorithm that dynamically adjusts time quantum based on average remaining burst time. The approach reduced unnecessary context switching while maintaining responsiveness, improving scheduling efficiency compared to traditional static quantum implementations.",
+      tech: ["Operating Systems", "Scheduling Algorithms"],
+      live: null,
+      codeLink: null,
+      demoPhotos: null,
+      innovation: [
+        "Dynamic mean-based time quantum calculation",
+        "Adaptive CPU scheduling optimization",
+        "Reduced context switching strategy",
+        "Enhanced Round Robin scheduling model",
+      ],
+      keyFeatures: [
+        "Dynamic quantum recalculation",
+        "CPU scheduling simulation",
+        "Performance comparison analysis",
+        "Burst time optimization",
+        "Context switch reduction",
+        "Scheduling efficiency improvements",
+        "Algorithm evaluation",
+        "Operating system research",
+      ],
+      code: null,
       preview: null,
     },
   ],
 
   achievements: [
-    { title: "GitHub Star", description: "Recognized as a GitHub Star for contributions to the developer community", date: "2023", icon: "Star" },
-    { title: "Hackathon Winner", description: "First place in the National AI Hackathon 2022", date: "2022", icon: "Trophy" },
-    { title: "Open Source Contributor", description: "Top 10 contributor to React ecosystem projects", date: "2021", icon: "GitPullRequest" },
-    { title: "Tech Speaker", description: "Presented at 15+ international conferences on web development", date: "2020–Present", icon: "Mic" },
-    { title: "Mentorship Award", description: "Received company award for mentoring junior developers", date: "2021", icon: "Users" },
-    { title: "Innovation Grant", description: "Received $50k grant for innovative AI research project", date: "2020", icon: "Lightbulb" },
+    {
+      title: "Secure Code Warrior",
+      description:
+        "Recognized for demonstrating strong secure coding practices and application security expertise.",
+      date: "2025",
+      icon: "Shield",
+    },
+    {
+      title: "Runner-up – Idea-a-thon",
+      description:
+        "Secured second place in Mastercard's innovation competition by presenting impactful engineering solutions.",
+      date: "2025",
+      icon: "Trophy",
+    },
+    {
+      title: "AI & Emerging Technologies Advocate",
+      description:
+        "Actively contributed to AI learning circles, Go/Rust SIGs, and enterprise AI adoption initiatives.",
+      date: "2025",
+      icon: "Lightbulb",
+    },
+    {
+      title: "Partner Bridge Portal – 1st Place",
+      description:
+        "Built a partner onboarding and product launch management portal helping teams identify downstream system impacts; won first place at Barclays Global Hackathon 2.0.",
+      date: "2023",
+      icon: "Trophy",
+    },
+    {
+      title: "Cross Sell: Path to 75",
+      description:
+        "Created a prototype strategy to increase deposit income through targeted cross-sell product recommendations; selected as a finalist at Barclays Global Hackathon 3.0.",
+      date: "2023",
+      icon: "TrendingUp",
+    },
+    {
+      title: "Prolific Coder Nominee",
+      description:
+        "Nominated for the Prolific Coder award during the USCB Barclays technology organization recognition program.",
+      date: "2022",
+      icon: "Award",
+    },
+    {
+      title: "Credit Card Customization POC",
+      description:
+        "Designed a proof-of-concept enabling personalized credit card rewards, benefits, and pricing based on customer credit profiles; recognized as a finalist at Barclays Global Hackathon 2.0.",
+      date: "2022",
+      icon: "CreditCard",
+    },
+    {
+      title: "Capstone Project Winner",
+      description:
+        "Won the Tech Graduate Program capstone competition by delivering a high-impact engineering solution.",
+      date: "2021",
+      icon: "Medal",
+    },
+    {
+      title: "Gold Badge in Competitive Programming",
+      description:
+        "Earned HackerRank Gold Badge by solving advanced algorithmic and programming challenges.",
+      date: "2021",
+      icon: "Code",
+    },
+    {
+      title: "Published Research Presenter",
+      description:
+        "Presented published research papers at academic conferences covering web applications, intelligent systems, and traffic management solutions.",
+      date: "2020–2021",
+      icon: "BookOpen",
+    },
+    {
+      title: "HACK4CAUSE 3.0 Finalist",
+      description:
+        "Achieved Gold Certification and finalist position in the HACK4CAUSE 3.0 innovation and technology competition.",
+      date: "2020",
+      icon: "Star",
+    },
+    {
+      title: "Community Leadership",
+      description:
+        "Led a 200+ member IEEE-SSIT chapter and organized hackathons, workshops, sponsorships, and technical events.",
+      date: "2018–2020",
+      icon: "Users",
+    },
   ],
 
   certificates: [
     {
-      name: "AI/ML Virtual Internship",
-      issuer: "Google",
-      date: "2024",
-      credentialId: "e291ca949fcfa3f415fccf9008e78266.",
-      link: "https://drive.google.com/file/d/1MLIs740REVglsrPR6w55NpTHzb1y60jc/view?usp=sharing"
+      name: "Claude Code in Action",
+      issuer: "Anthropic",
+      date: "May 2026",
+      credentialId: "5zxaweyu44mz",
+      category: ["AI & Machine Learning"],
+      link: null,
     },
     {
-      name: "Problem Solving",
-      issuer: "Hackerrank",
-      date: "2024",
-      credentialId: "FE35A5B19540",
-      link: "https://drive.google.com/file/d/1yAo4pjXy919k2JgVuGl17t557EF8_tcC/view?usp=sharing"
+      name: "Microsoft Copilot: The Art of Prompt Writing",
+      issuer: "LinkedIn",
+      date: "Feb 2025",
+      credentialId: null,
+      category: ["AI & Machine Learning"],
+      link: null,
     },
     {
-      name: "Learnathon 2024",
-      issuer: "ICT Academy",
-      date: "2024",
-      credentialId: "ICT-345678",
-      link: "https://drive.google.com/file/d/1_dafaqNtyGAcrnIrVn-QHxP1UYnzwMv_/view?usp=sharing"
+      name: "DevOps Foundations: DevSecOps",
+      issuer: "LinkedIn",
+      date: "Feb 2025",
+      credentialId: null,
+      category: ["DevOps & Cloud"],
+      link: null,
     },
     {
-      name: "AI Engineer Internship",
-      issuer: "NoviTech private limited",
-      date: "2024",
-      credentialId: "AIIN2547",
-      link: "https://drive.google.com/file/d/16XrgsZyLNlkYf8NN_oVLD0l9XFcfLa71/view?usp=sharing"
+      name: "Agile Software Development: Code Quality",
+      issuer: "LinkedIn",
+      date: "Oct 2024",
+      credentialId: null,
+      category: ["Agile & Project Management", "Java & Software Development"],
+      link: null,
     },
     {
-      name: "Data Analyst Internship",
-      issuer: "Unified Mentor Pvt Ltd",
-      date: "2025",
-      credentialId: "U85500HR2023PTC115118",
-      link: "https://drive.google.com/file/d/14OOEkrdQOJX_KJl8RVgsz0UKxpcHKQYE/view?usp=sharing"
+      name: "React: Software Architecture",
+      issuer: "LinkedIn",
+      date: "Jan 2025",
+      credentialId: null,
+      category: ["Frontend & Web Development"],
+      link: null,
     },
     {
-      name: "ML Engineer Internship",
-      issuer: "SkillCraft Technology Pvt Ltd",
-      date: "2025",
-      credentialId: "SCT/FEB25/0771",
-      link: "https://drive.google.com/file/d/1NE7vBZKr4PJkCJLLCOWbSV99J1btOtjg/view?usp=sharing"
-    }
+      name: "Scrum: The Basics",
+      issuer: "LinkedIn",
+      date: "Jan 2025",
+      credentialId: null,
+      category: ["Agile & Project Management"],
+      link: null,
+    },
+    {
+      name: "Career Essentials in Data Analysis by Microsoft and LinkedIn",
+      issuer: "Microsoft",
+      date: "Jan 2025",
+      credentialId: null,
+      category: ["Data Analytics & Statistics"],
+      link: null,
+    },
+    {
+      name: "React Essential Training",
+      issuer: "LinkedIn",
+      date: "Jan 2025",
+      credentialId: null,
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Java: Advanced Concepts for High-Performance Development",
+      issuer: "LinkedIn",
+      date: "Jan 2025",
+      credentialId: null,
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Spring 6: Design Patterns",
+      issuer: "LinkedIn",
+      date: "Dec 2024",
+      credentialId: null,
+      category: ["Java & Software Development", "Spring Framework"],
+      link: null,
+    },
+    {
+      name: "Data Engineering Foundations",
+      issuer: "LinkedIn",
+      date: "Oct 2024",
+      credentialId: null,
+      category: ["Data Analytics & Statistics"],
+      link: null,
+    },
+    {
+      name: "Aha! Product Management Professional Certificate",
+      issuer: "LinkedIn",
+      date: "Oct 2024",
+      credentialId:
+        "745af5f875df46645fed4df75310d307c2b8ec1a7124ad35fc8d64c049928eee",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "Microservices: Design Patterns",
+      issuer: "LinkedIn",
+      date: "Apr 2024",
+      credentialId:
+        "abd180327603dc4894d6ab3039f39817e776f605848f3f089e916c6d2c0cb32b",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Predictive Analytics Essential Training: Data Mining",
+      issuer: "IIBA",
+      date: "Oct 2024",
+      credentialId:
+        "4c99d9a3835f43d72cd5aaea794c7d8d44a777ee6fd1d2054589c478357be33c",
+      category: ["Data Analytics & Statistics", "AI & Machine Learning"],
+      link: null,
+    },
+    {
+      name: "Six Sigma: Black Belt",
+      issuer: "Project Management Institute",
+      date: "Aug 2024",
+      credentialId: null,
+      category: ["Agile & Project Management", "Quality & Operations"],
+      link: null,
+    },
+    {
+      name: "Business Mathematics",
+      issuer: "Vellore Institute of Technology",
+      date: "Jun 2020",
+      credentialId: "5c3f50ab0bb49c684e01985b459c897",
+      category: ["Finance & Accounting"],
+      link: null,
+    },
+    {
+      name: "Automata Theory",
+      issuer: "Stanford University",
+      date: "Nov 2018",
+      credentialId: "667187d5074342cf967f02a3327234f4",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Accounting and Financial Management",
+      issuer: "Vellore Institute of Technology",
+      date: "Jun 2020",
+      credentialId: "9b28c0757d3b438d8182b62232c8fa55",
+      category: ["Finance & Accounting"],
+      link: null,
+    },
+    {
+      name: "Technical Product Management",
+      issuer: "Project Management Institute",
+      date: "Sep 2023",
+      credentialId:
+        "5e566cd8a028b0185d8ec49e6b14b5bda9db9e06d995b9cbb5dabdc6928726fd",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "Product Management: Building a Product Strategy",
+      issuer: "Project Management Institute",
+      date: "Sep 2023",
+      credentialId:
+        "f772470f1c97cd27e62b4c50ca022d3f0e383b8ed92371204d03a5d0007ec060",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "Product Management: Building a Product Roadmap",
+      issuer: "Project Management Institute",
+      date: "Sep 2023",
+      credentialId:
+        "f4dfddc1d8528975c6559b49adc18ff4ae5b1a940f8f9f3ce99e6c62a56150c2",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "Product Management: Customer Development",
+      issuer: "IIBA",
+      date: "Sep 2023",
+      credentialId:
+        "5a22ef0e6aad7431062c84cfce8e1236fbb33c39fdcb12b3f5dec51ce64a9393",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "Tech Trends",
+      issuer: "National Association of State Boards of Accountancy (NASBA)",
+      date: "Apr 2024",
+      credentialId:
+        "3e53d3ff49e2af246f0dc5b2e563428e9aa5a29c043779740a80a489de1b5df4",
+      category: ["AI & Machine Learning", "Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Agile Software Development: Scrum for Developers",
+      issuer: "Project Management Institute",
+      date: "Mar 2024",
+      credentialId:
+        "de22e4bf71c2d5b3cef2dc216643d8d9ce1f9e596d9c4ca1c579b2a1c8257ca6",
+      category: ["Agile & Project Management"],
+      link: null,
+    },
+    {
+      name: "Transitioning from Waterfall to Agile Project Management",
+      issuer: "Project Management Institute",
+      date: "Mar 2024",
+      credentialId:
+        "9eab6ab79aff46496755b9bbfa4b28f304af793ebd9df78aa73fad17206a59d9",
+      category: ["Agile & Project Management"],
+      link: null,
+    },
+    {
+      name: "Product Management First Steps",
+      issuer: "Project Management Institute",
+      date: "Sep 2023",
+      credentialId:
+        "25ecf04f5667bf76c88738580384c64f06fd42ece07a321f3e03e8ad1b657ee5",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "Technical Product Management",
+      issuer: "IIBA",
+      date: "Sep 2023",
+      credentialId:
+        "9a7abc8d48c9923db79465e8461ed99eab662d4d5399c5c7ae91a9a1f3baa60f",
+      category: ["Product Management"],
+      link: null,
+    },
+    {
+      name: "DevOps Foundation",
+      issuer: "National Association of State Boards of Accountancy (NASBA)",
+      date: "Feb 2024",
+      credentialId:
+        "5d2200335fc1645421e4313bd84a224ada9e511cfe9384db4ef82c968a25d515",
+      category: ["DevOps & Cloud"],
+      link: null,
+    },
+    {
+      name: "Six Sigma Green Belt",
+      issuer: "Project Management Institute",
+      date: "Jan 2024",
+      credentialId:
+        "7b551ab1a4d2b9f57441a8e06c0d260534fac73391bbb0da8033768e5a157f9c",
+      category: ["Quality & Operations", "Agile & Project Management"],
+      link: null,
+    },
+    {
+      name: "Financial Accounting Part-2",
+      issuer: "National Association of State Boards of Accountancy (NASBA)",
+      date: "Aug 2023",
+      credentialId: null,
+      category: ["Finance & Accounting"],
+      link: null,
+    },
+    {
+      name: "Tailwind CSS Essential Training",
+      issuer: "LinkedIn",
+      date: "Sep 2023",
+      credentialId:
+        "3600be36d3f5998510d3b458481e3f65dfeacca1fe54a3fa15202119f587bcf8",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Learning Jenkins",
+      issuer: "LinkedIn",
+      date: "Sep 2023",
+      credentialId:
+        "ce8235969e6a8085a788d24dc867a7aa09a2e87b361c624c8b598c1d686f427b",
+      category: ["DevOps & Cloud"],
+      link: null,
+    },
+    {
+      name: "Java Design Patterns: Structural",
+      issuer: "LinkedIn",
+      date: "Jun 2023",
+      credentialId: "AQFXo916XKiF6icB03zzHNIS_QSl",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Financial Accounting Part 1",
+      issuer: "National Association of State Boards of Accountancy (NASBA)",
+      date: "Aug 2023",
+      credentialId:
+        "bc71b141a4000da9067e6013f85160e10764afed0a548c1d061ecbcdce93d53c",
+      category: ["Finance & Accounting"],
+      link: null,
+    },
+    {
+      name: "Software Architecture: Breaking a Monolith into Microservices",
+      issuer: "LinkedIn",
+      date: "Jul 2023",
+      credentialId:
+        "2ab16f1863358780698ad8b0ad90090024e3ad6db3f1f6c87c3e5d88e7054ba2",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Blockchain: Foundations and Use Cases",
+      issuer: "Coursera",
+      date: "Sep 2022",
+      credentialId: "F7YJXL6KL8R9",
+      category: ["Security & Networking"],
+      link: null,
+    },
+    {
+      name: "Software Design: Code and Design Smells",
+      issuer: "LinkedIn",
+      date: "May 2023",
+      credentialId:
+        "cf4abeed2c4d3cecae3df066e2cc0b401e1674729f372fc92dfa3a198cd4e1c3",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Software Testing Tutorial",
+      issuer: "Great Learning",
+      date: "Apr 2023",
+      credentialId: "BUSUYPAM",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Spring Data Repositories",
+      issuer: "Coursera",
+      date: "May 2023",
+      credentialId: "SHRNLCLY29CU",
+      category: ["Spring Framework"],
+      link: null,
+    },
+    {
+      name: "Spring - Cloud Overview",
+      issuer: "Coursera",
+      date: "May 2023",
+      credentialId: "MAKKQ6V9ZP4V",
+      category: ["Spring Framework", "DevOps & Cloud"],
+      link: null,
+    },
+    {
+      name: "Spring MVC, Spring Boot and Rest Controllers",
+      issuer: "Coursera",
+      date: "May 2023",
+      credentialId: "YWVYRPHSBVY3",
+      category: ["Spring Framework"],
+      link: null,
+    },
+    {
+      name: "Spring - Ecosystem and Core",
+      issuer: "Coursera",
+      date: "May 2023",
+      credentialId: "WQED5SLNRYKW",
+      category: ["Spring Framework"],
+      link: null,
+    },
+    {
+      name: "Spring Framework Specialization",
+      issuer: "Coursera",
+      date: "May 2023",
+      credentialId: "BRWS7938WAQ4",
+      category: ["Spring Framework"],
+      link: null,
+    },
+    {
+      name: "React: Design Patterns",
+      issuer: "LinkedIn",
+      date: "May 2023",
+      credentialId:
+        "93bd6d2fe9c9fc6c6f8d913507f22cb0d87dfcca3a6fa6db51d98843d363437b",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "AWS Cloud Practitioner Essentials",
+      issuer: "Coursera",
+      date: "Sep 2022",
+      credentialId: "LHZL8LUAZHVD",
+      category: ["DevOps & Cloud"],
+      link: null,
+    },
+    {
+      name: "Data Structures in C++",
+      issuer: "Udemy",
+      date: "Jul 2021",
+      credentialId: "UC-a59fcffe-fd54-4893-b7a8-c03dc69b8942",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "PAYPAL & STRIPE: Online Payment Systems. 2 in 1",
+      issuer: "Udemy",
+      date: "Jul 2021",
+      credentialId: "UC-0a771dd2-8cff-4b51-8ba2-fccaa3274710",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Fundamentals of Network Security",
+      issuer: "Udemy",
+      date: "Jul 2021",
+      credentialId: "UC-2d906430-a029-4b40-9656-95923db72963",
+      category: ["Security & Networking"],
+      link: null,
+    },
+    {
+      name: "Write and Publish a Research Paper: Complete Guide v6",
+      issuer: "Udemy",
+      date: "Jul 2021",
+      credentialId: "UC-55474b65-2c8f-4300-a2a2-140866c6df19",
+      category: ["Soft Skills & Leadership"],
+      link: null,
+    },
+    {
+      name: "Elements of AI",
+      issuer: "University of Helsinki and Reaktor",
+      date: "Jul 2021",
+      credentialId: "fznmt5v1t47",
+      category: ["AI & Machine Learning"],
+      link: null,
+    },
+    {
+      name: "Excel Charts and Graphs: Master Data Visualization",
+      issuer: "Udemy",
+      date: "Apr 2021",
+      credentialId: "UC-59dd65bc-4a7d-48ba-9db7-2711b81d43c3",
+      category: ["Data Analytics & Statistics"],
+      link: null,
+    },
+    {
+      name: "Complete Course of SQL Database Programming",
+      issuer: "Udemy",
+      date: "Apr 2021",
+      credentialId: "UC-1673bb18-8596-4e41-a8ed-0cac32842683",
+      category: ["Data Analytics & Statistics"],
+      link: null,
+    },
+    {
+      name: "Statistics & Probability for Data Science",
+      issuer: "Udemy",
+      date: "Apr 2021",
+      credentialId: "UC-7374655d-643b-49e7-be0d-2fc811e6b259",
+      category: ["Data Analytics & Statistics"],
+      link: null,
+    },
+    {
+      name: "Support Vector Machines in Python: SVM Concepts & Code",
+      issuer: "Udemy",
+      date: "Apr 2021",
+      credentialId: "UC-ecd9ee34-9758-4c94-9f3d-f7f4849d333b",
+      category: ["AI & Machine Learning"],
+      link: null,
+    },
+    {
+      name: "The Hands On Machine Learning Course",
+      issuer: "Udemy",
+      date: "Apr 2021",
+      credentialId: "UC-26b349e0-175a-45e5-9559-41dc0477280c",
+      category: ["AI & Machine Learning"],
+      link: null,
+    },
+    {
+      name: "Modern JavaScript for React JS - ES6",
+      issuer: "Udemy",
+      date: "Dec 2020",
+      credentialId: "UC-45a17413-9a27-4509-ae57-fb120108e6d6",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Microsoft Excel - Learn MS EXCEL For DATA Analysis",
+      issuer: "Udemy",
+      date: null,
+      credentialId: "UC-6851fe6d-0eb6-417a-a44d-632b1377edb2",
+      category: ["Data Analytics & Statistics"],
+      link: null,
+    },
+    {
+      name: "Getting Started with Azure",
+      issuer: "Coursera",
+      date: "Dec 2020",
+      credentialId: "N2PLAQM9CHZ2",
+      category: ["DevOps & Cloud"],
+      link: null,
+    },
+    {
+      name: "Fundamentals of Parallelism on Intel Architecture",
+      issuer: "Intel",
+      date: null,
+      credentialId: "PMGJ5LWYENLB",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Rin Career Academy Course",
+      issuer: "Rin Career Academy",
+      date: null,
+      credentialId: null,
+      category: ["Soft Skills & Leadership"],
+      link: null,
+    },
+    {
+      name: "Water Week Idea-a-thon",
+      issuer: "Vellore Institute of Technology",
+      date: null,
+      credentialId: null,
+      category: ["Soft Skills & Leadership"],
+      link: null,
+    },
+    {
+      name: "Web-a-Thon",
+      issuer: "Vellore Institute of Technology",
+      date: null,
+      credentialId: null,
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "MIS - Model United Nation",
+      issuer: "Modern Indian School, Kathmandu",
+      date: "Jan 2016",
+      credentialId: null,
+      category: ["Soft Skills & Leadership"],
+      link: null,
+    },
+    {
+      name: "VIT - Model United Nation",
+      issuer: "Vellore Institute of Technology",
+      date: "Jan 2018",
+      credentialId: null,
+      category: ["Soft Skills & Leadership"],
+      link: null,
+    },
+    {
+      name: "JavaScript: Coding Challenge Bootcamp - 2020",
+      issuer: "Udemy",
+      date: "May 2020",
+      credentialId: "UC-e8e75d0d-5fb7-4b84-a419-6b04996f3556",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Bootstrap & jQuery - Certification Course for Beginners",
+      issuer: "Udemy",
+      date: "Mar 2020",
+      credentialId: "UC-63e5375b-b9b5-4a7b-a802-297207f31cfc",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Single Page Web Applications with AngularJS",
+      issuer: "Coursera",
+      date: "Nov 2019",
+      credentialId: "G6TCFFWFA8RS",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Networking and Security Architecture with VMware NSX",
+      issuer: "Coursera",
+      date: "Nov 2019",
+      credentialId: "J4T8CQX6RHCN",
+      category: ["Security & Networking"],
+      link: null,
+    },
+    {
+      name: "Cybersecurity and the Internet of Things",
+      issuer: "Coursera",
+      date: "Sep 2019",
+      credentialId: "V42G4BDZLSDZ",
+      category: ["Security & Networking"],
+      link: null,
+    },
+    {
+      name: "Advanced Styling with Responsive Design",
+      issuer: "Coursera",
+      date: null,
+      credentialId: "CVRRZZ39U3LR",
+      category: ["Frontend & Web Development"],
+      link: null,
+    },
+    {
+      name: "Machine Learning",
+      issuer: "Coursera",
+      date: "Jun 2019",
+      credentialId: "MNDJ9KHPAYFT",
+      category: ["AI & Machine Learning"],
+      link: null,
+    },
+    {
+      name: "Internet Connection: How to Get Online?",
+      issuer: "Coursera",
+      date: "May 2019",
+      credentialId: "UKENUAT3PPBP",
+      category: ["Security & Networking"],
+      link: null,
+    },
+    {
+      name: "Fundamentals of Digital Image and Video Processing",
+      issuer: "Coursera",
+      date: "Jun 2019",
+      credentialId: null,
+      category: ["AI & Machine Learning"],
+      link: null,
+    },
+    {
+      name: "Getting Started With Application Development",
+      issuer: "Coursera",
+      date: "May 2019",
+      credentialId: "986Z5KAKXUTF",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Computer Architecture (Архитектура ЭВМ)",
+      issuer: "Coursera",
+      date: "Nov 2018",
+      credentialId: "XUY65REJG5TE",
+      category: ["Java & Software Development"],
+      link: null,
+    },
+    {
+      name: "Image and Video Processing: From Mars to Hollywood with a Stop at the Hospital",
+      issuer: "Coursera",
+      date: "Mar 2019",
+      credentialId: "NHMCMSMGY66M",
+      category: ["AI & Machine Learning"],
+      link: null,
+    },
+  ],
+
+  additionalCertDetails: [
+    {
+      title: "Continuous Learning",
+      text: "Completed 100+ hours of professional development courses annually",
+      code: "DEV_OPS_01",
+    },
+    // {
+    //   title: "Industry Certifications",
+    //   text: "Maintained 6 active technical certifications",
+    //   code: "SEC_LVL_05",
+    // },
+    {
+      title: "Workshops",
+      text: "Attended 50+ technical workshops and seminars",
+      code: "WRK_SHOP_12",
+    },
   ],
 
   publications: [
-    { title: "Modern Web Architecture Patterns", publication: "Tech Journal 2022", description: "Published research on scalable web application architectures." },
-    { title: "Real‑time Data Processing with WebSockets", publication: "Conference 2021", description: "Presented innovative approaches to real‑time data streaming." },
-    { title: "Efficient Data Synchronization Method", publication: "Patent #12345", description: "Patent for distributed system data‑sync optimization." },
+    {
+      title: "STARTOFF: WEB APPLICATION",
+      publication:
+        "International Journal of Engineering Applied Sciences and Technology (IJEAST)",
+      published: "August 15, 2021",
+      description:
+        "Published research on a web application for startup ecosystem support, covering design, implementation, and impact analysis.",
+      link: "http://ijeast.com/papers/267-274,Tesma602,IJEAST.pdf",
+    },
+    {
+      title: "A Novel Approach for Accident Detection and Traffic Control",
+      publication: "Journal of Information and Computational Science (JICS)",
+      description:
+        "Presented a novel system for real-time accident detection and traffic management using sensor data and machine learning algorithms.",
+      published: "October 2020",
+    },
   ],
 };

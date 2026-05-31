@@ -60,13 +60,13 @@ export const LoadingScreen = ({ onComplete }: LoadingScreenProps) => {
         
         {phase === 2 && (
           <div className="animate-in fade-in slide-in-from-bottom-4 duration-700">
-            <TypewriterText text="I'm Nathishwar" onComplete={() => setTimeout(() => setPhase(3), 800)} />
+            <TypewriterText text="I'm Naman" onComplete={() => setTimeout(() => setPhase(3), 800)} />
           </div>
         )}
         
         {phase >= 3 && (
           <div className={`flex flex-col items-center gap-6 transition-all duration-1000 ease-in-out ${phase >= 4 ? 'opacity-0 blur-md scale-105 pointer-events-none' : 'opacity-100'}`}>
-            <div className="text-2xl md:text-4xl text-emerald-400 font-bold">I'm Nathishwar</div>
+            <div className="text-2xl md:text-4xl text-emerald-400 font-bold">I'm Naman</div>
             <div className="text-xl md:text-3xl leading-relaxed max-w-3xl text-cyan-100 mt-4">
               {phase === 3 ? (
                 <TypewriterText 

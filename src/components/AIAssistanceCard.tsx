@@ -14,7 +14,7 @@ export const AIAssistanceCard = () => {
       const script = document.createElement("script");
       script.src = "https://bots.easy-peasy.ai/chat.min.js";
       script.defer = true;
-      script.setAttribute("data-chat-url", "https://bots.easy-peasy.ai/bot/6fc51d13-714c-4afd-bf29-1ef67377b663");
+      script.setAttribute("data-chat-url", "https://bots.easy-peasy.ai/bot/6b2bb14f-02e1-4f34-a7c9-f1d68e0f6fc3");
       script.setAttribute("data-btn-position", "bottom-right");
       script.setAttribute("data-widget-btn-color", "#6366f1");
       

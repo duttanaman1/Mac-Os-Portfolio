@@ -2,7 +2,7 @@
 export const config = {
     terminal: {
         welcomeMessages: [
-            "Welcome to Nathishwar's Portfolio Terminal",
+            "Welcome to Naman's Portfolio Terminal",
             "Type 'help' to see available commands",
             "Explore my projects, skills, and experiences",
             "Use 'about' to learn more about me",
@@ -13,7 +13,6 @@ export const config = {
             "Initializing secure connection...",
             "Decrypting portfolio data...",
             "Loading project matrix...",
-            "Establishing quantum link...",
             "Compiling information...",
             "Access granted.",
         ],
@@ -32,9 +31,8 @@ export const config = {
         }
     },
     meta: {
-        title: "Nathishwar | AI-Powered Full Stack Developer",
-        description: "Interactive terminal-style portfolio of Nathishwar C, an AI-Powered Full Stack Developer specializing in React, Node.js, and Python automation.",
-        author: "Nathishwar C",
-        twitterHandle: "@nathishwarc"
+        title: "Naman | AI-Powered Full Stack Developer",
+        description: "Interactive terminal-style portfolio of Naman Dutta.",
+        author: "Naman Dutta",
     }
 };

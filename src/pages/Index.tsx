@@ -4,6 +4,7 @@ import { Terminal, TerminalHandle } from "@/components/Terminal";
 import { LoadingScreen } from "@/components/LoadingScreen";
 import { ProfileCard } from "@/components/ProfileCard";
 import { GitHubActivityCard } from "@/components/GitHubActivityCard";
+import { SkillsVisualization } from "@/components/SkillsVisualization";
 import { About } from "./About";
 import { Projects } from "./Projects";
 import { Skills } from "./Skills";
@@ -24,9 +25,12 @@ const Index = () => {
     const script = document.createElement("script");
     script.src = "https://bots.easy-peasy.ai/chat.min.js";
     script.defer = true;
-    script.setAttribute("data-chat-url", "https://bots.easy-peasy.ai/bot/6fc51d13-714c-4afd-bf29-1ef67377b663");
-    script.setAttribute("data-btn-position", "bottom-left");
-    script.setAttribute("data-widget-btn-color", "#1F2D3D");
+    script.setAttribute(
+      "data-chat-url",
+      "https://bots.easy-peasy.ai/bot/6b2bb14f-02e1-4f34-a7c9-f1d68e0f6fc3",
+    );
+    script.setAttribute("data-btn-position", "bottom-right");
+    script.setAttribute("data-widget-btn-color", "#6366f1");
     script.id = "easy-peasy-bot-script";
 
     document.body.appendChild(script);
@@ -41,7 +45,6 @@ const Index = () => {
   }, []);
 
   // No early return, render both if loading so it overlays
-
 
   const handleSectionChange = (section: string) => {
     setActiveSection(section);
@@ -58,7 +61,7 @@ const Index = () => {
           resume: "resume",
           experience: "experience",
           achievements: "achievements",
-          certificates: "certificates"
+          certificates: "certificates",
         };
 
         const command = commandMap[section];
@@ -101,24 +104,24 @@ const Index = () => {
 
             {/* Profile Cards Area - 25% width on desktop, 100% on mobile */}
             <div className="w-full lg:w-[25%] p-4 lg:p-8 lg:pl-0 flex flex-col gap-4 h-auto lg:h-full">
-              <div className="flex-[2] min-h-0">
+              <div className="flex-[2] max-h-[500px]">
                 <ProfileCard
                   name={portfolioData.about.name}
                   role={portfolioData.about.role}
                   profileCard={portfolioData.about.bio}
+                  intros={portfolioData.about.intros}
                   bio={portfolioData.about.bio}
                   location={portfolioData.about.location}
                   github={portfolioData.contact.github}
                   linkedin={portfolioData.contact.linkedin}
-                  twitter={portfolioData.contact.twitter}
                   website={portfolioData.contact.website}
-                  instagram={portfolioData.contact.instagram}
                   email={portfolioData.contact.email}
                 />
               </div>
-              <div className="flex-1 min-h-0">
-                <GitHubActivityCard />
+              <div className="overflow-y-auto p-4 md:p-6 custom-scrollbar">
+                TODO: Add Something
               </div>
+
             </div>
           </div>
         );
@@ -131,7 +134,10 @@ const Index = () => {
       <div className="flex flex-col md:flex-row h-screen w-full bg-background bg-black overflow-hidden">
         {/* Dock Sidebar - Hidden on mobile, or bottom? For now, sidebar on tablet+ */}
         <div className="hidden md:block w-20 lg:w-24 bg-gradient-to-b from-[#0d1a2b] via-[#1f2d3d] to-[#3c4b57] border-r border-border/50 shrink-0 relative z-50">
-          <Dock activeSection={activeSection} onSectionChange={handleSectionChange} />
+          <Dock
+            activeSection={activeSection}
+            onSectionChange={handleSectionChange}
+          />
         </div>
 
         {/* Main Content Area */}
@@ -141,7 +147,11 @@ const Index = () => {
           {/* Mobile Dock (Bottom Bar) */}
           <div className="md:hidden absolute bottom-4 left-0 right-0 flex justify-center z-50 pointer-events-none">
             <div className="bg-black/20 backdrop-blur-md rounded-2xl pointer-events-auto">
-              <Dock activeSection={activeSection} onSectionChange={handleSectionChange} isMobile={true} />
+              <Dock
+                activeSection={activeSection}
+                onSectionChange={handleSectionChange}
+                isMobile={true}
+              />
             </div>
           </div>
         </div>

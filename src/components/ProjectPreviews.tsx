@@ -52,8 +52,7 @@ export const ProjectPreview: React.FC<ProjectPreviewProps> = ({
             </div>
             <h3 className="text-lg font-bold text-white tracking-tight line-clamp-1">{projectName}</h3>
           </div>
-          
-          <p className="text-xs text-white/40 leading-relaxed line-clamp-2 font-medium italic">
+          <p className="text-xs text-white/40 leading-relaxed line-clamp-6 font-medium italic">
             "{description}"
           </p>
         </div>

@@ -252,7 +252,7 @@ export default function ExperienceTimelinePro() {
 
                 <div
                   className={`absolute rounded-3xl bg-black/40 backdrop-blur-3xl border border-white/10 shadow-2xl p-6 transition-all duration-500 ${hovered === i ? "opacity-100 scale-100 z-50 translate-y-0" : "opacity-0 scale-95 z-10 pointer-events-none translate-y-4"}`}
-                  style={{ left, top, width, height }}
+                  style={{ left, top, width }}
                   onMouseEnter={() => setHovered(i)}
                   onMouseLeave={() => setHovered(null)}>
                   <div className="flex items-start justify-between gap-4">

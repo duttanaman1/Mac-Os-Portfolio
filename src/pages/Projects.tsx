@@ -147,7 +147,7 @@ export const Projects = () => {
                   </div>
                   
                   <p className="text-white/40 text-[15px] font-medium leading-relaxed line-clamp-2">
-                    {project.description}
+                    {project.subtitle}
                   </p>
 
                   <div className="flex flex-wrap gap-2">
@@ -183,7 +183,7 @@ export const Projects = () => {
         </div>
 
         {/* Footer CTA */}
-        <footer className="pt-24 pb-12 border-t border-white/5 flex flex-col items-center gap-8">
+        {/* <footer className="pt-24 pb-12 border-t border-white/5 flex flex-col items-center gap-8">
            <div className="text-center space-y-4">
               <h3 className="text-2xl font-bold">Have a project in mind?</h3>
               <p className="text-white/40">Open for collaborations and interesting AI projects.</p>
@@ -194,7 +194,7 @@ export const Projects = () => {
            >
              View Extended Archive <ArrowUpRight className="w-4 h-4" />
            </button>
-        </footer>
+        </footer> */}
 
       </div>
 
@@ -205,4 +205,4 @@ export const Projects = () => {
       />
     </div>
   );
-};
+};
