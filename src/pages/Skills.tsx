@@ -1,3 +1,4 @@
+import { useState } from "react";
 import SkillsOrbit from "@/components/SkillsOrbit";
 import SkillsDetails from "@/components/SkillsDetails";
 
@@ -10,6 +11,7 @@ import { BottomSkillsCard } from "@/components/BottomSkillsCard";
 // ✅ Main Component
 // ---------------------------------------------------------------------
 export const Skills = () => {
+  const [showDetails, setShowDetails] = useState(false);
 
   return (
     <div
@@ -24,8 +26,7 @@ export const Skills = () => {
 
       {/* Orbit */}
       <div className="absolute inset-0 h-full z-0 pointer-events-auto">
-        <SkillsOrbit />
-        <SkillsDetails />
+        <SkillsOrbit onCenterClick={() => setShowDetails(true)} />
       </div>
 
       {/* Foreground */}
@@ -106,6 +107,27 @@ export const Skills = () => {
         <BottomSkillsCard skills={portfolioData.coreSkills} />
 
       </div>
+
+      {/* ------------------------------------------------------------------ */}
+      {/* ✅ SKILLS DETAILS MODAL */}
+      {/* ------------------------------------------------------------------ */}
+      {showDetails && (
+        <div className="absolute inset-0 z-50 flex items-center justify-center p-4 md:p-8 bg-black/60 backdrop-blur-md pointer-events-auto">
+          <div className="relative w-full max-w-5xl max-h-full overflow-y-auto bg-[#0D1A2B] border border-cyan-500/30 rounded-2xl shadow-[0_0_40px_rgba(8,145,178,0.2)] no-scrollbar">
+            <button
+              onClick={() => setShowDetails(false)}
+              className="absolute top-4 right-4 z-10 p-2 text-cyan-400 hover:text-cyan-200 bg-[#1F2D3D] hover:bg-[#3C4B57] rounded-full transition-colors border border-cyan-500/20"
+            >
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+            <div className="p-6 md:p-10">
+              <SkillsDetails />
+            </div>
+          </div>
+        </div>
+      )}
 
     </div>
   );

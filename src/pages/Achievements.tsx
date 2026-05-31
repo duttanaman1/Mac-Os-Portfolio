@@ -59,13 +59,13 @@ export default function Achievements() {
           </p>
         </header>
 
-        {/* Central Visualization */}
+        {/* Central Visualization
         <div className="flex justify-center py-12 relative">
           <div className="absolute inset-0 bg-cyan-500/10 blur-[100px] rounded-full scale-50" />
           <div className="relative hover:scale-105 transition-transform duration-700 cursor-grab active:cursor-grabbing">
             <Achive />
           </div>
-        </div>
+        </div> */}
 
         {/* Main Achievements Grid */}
         <section className="space-y-12">

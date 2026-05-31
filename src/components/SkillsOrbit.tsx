@@ -40,8 +40,8 @@ const OrbitingSkill = memo(({ config, angle }: OrbitingSkillProps) => {
           className="w-full h-full flex items-center justify-center rounded-full bg-gray-900 bg-opacity-50 backdrop-blur-sm border border-gray-700 transition-all duration-300"
           style={{
             transform: isHovered ? 'scale(1.2)' : 'scale(1)',
-            filter: isHovered 
-              ? `drop-shadow(0 0 6px var(--glow-color)) drop-shadow(0 0 10px var(--glow-color)) saturate(1)` 
+            filter: isHovered
+              ? `drop-shadow(0 0 6px var(--glow-color)) drop-shadow(0 0 10px var(--glow-color)) saturate(1)`
               : 'saturate(0) grayscale(0.5) opacity(0.8)',
           }}
         >
@@ -51,7 +51,7 @@ const OrbitingSkill = memo(({ config, angle }: OrbitingSkillProps) => {
         </div>
         {/* Label on hover */}
         {isHovered && (
-          <div 
+          <div
             className="absolute -top-1 left-1/2 -translate-x-1/2 -translate-y-full px-3 py-1 text-sm text-white bg-black bg-opacity-70 rounded-md shadow-lg whitespace-nowrap z-40"
           >
             {label}
@@ -101,7 +101,7 @@ GlowingOrbitPath.displayName = 'GlowingOrbitPath';
 
 // --- Main Skill Orbit Component ---
 // This component manages the state and animation loop.
-const SkillOrbit: React.FC = () => {
+const SkillOrbit: React.FC<{ onCenterClick?: () => void }> = ({ onCenterClick }) => {
   const [angle, setAngle] = useState(0);
   const [hoveredOrbit, setHoveredOrbit] = useState<number | null>(null);
   const animationFrameRef = useRef<number>();
@@ -127,7 +127,7 @@ const SkillOrbit: React.FC = () => {
   const orbits = Array.from(new Set(skillsOrbitConfig.map(s => s.orbitId))).map(id => {
     const skillsInOrbit = skillsOrbitConfig.filter(s => s.orbitId === id);
     const radius = skillsInOrbit[0].orbitRadius;
-    const glowColor = skillsInOrbit[0].glowColor || 'cyan'; 
+    const glowColor = skillsInOrbit[0].glowColor || 'cyan';
     return {
       id,
       radius,
@@ -153,8 +153,8 @@ const SkillOrbit: React.FC = () => {
       </style>
 
       {/* SVG Container for Orbits */}
-      <svg 
-        className="absolute w-full h-full" 
+      <svg
+        className="absolute w-full h-full"
         viewBox="-400 -400 800 800" // Center the viewbox
         preserveAspectRatio="xMidYMid meet"
       >
@@ -174,8 +174,11 @@ const SkillOrbit: React.FC = () => {
       </svg>
 
       {/* Centerpiece */}
-      <div className="relative z-20 flex flex-col items-center justify-center w-28 h-28 bg-gray-900 border-2 border-cyan-500 rounded-full shadow-[0_0_20px_theme(colors.cyan.500),_0_0_30px_theme(colors.cyan.600)_inset]">
-        <span className="text-2xl font-bold text-white tracking-widest" onClick={()=>alert("mess")}>SKILLS</span>
+      <div
+        className="relative z-20 flex flex-col items-center justify-center w-28 h-28 bg-gray-900 border-2 border-cyan-500 rounded-full shadow-[0_0_20px_theme(colors.cyan.500),_0_0_30px_theme(colors.cyan.600)_inset] cursor-pointer hover:scale-105 transition-transform duration-300"
+        onClick={onCenterClick}
+      >
+        <span className="text-2xl font-bold text-white tracking-widest pointer-events-none">SKILLS</span>
       </div>
 
       {/* Skills Container */}
@@ -203,10 +206,10 @@ SkillOrbit.displayName = 'SkillOrbit';
 
 // --- App Component ---
 // This is the main export for your application.
-export default function App() {
+export default function App({ onCenterClick }: { onCenterClick?: () => void }) {
   return (
-    <div className="h-screen w-screen bg-gray-950 text-white">
-      <SkillOrbit />
+    <div className="h-full w-full flex items-center justify-center bg-transparent text-white">
+      <SkillOrbit onCenterClick={onCenterClick} />
     </div>
   );
 }
